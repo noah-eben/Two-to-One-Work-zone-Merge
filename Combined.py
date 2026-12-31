@@ -74,7 +74,7 @@ if D > C:
 # 4. Simulation
 W = World(
     name = " Merge Bottleneck Simulation",
-    deltan = 1, # Defines how many vehicles are grouped together (i.e., platoon size).
+    deltan = 5, # Defines how many vehicles are grouped together (i.e., platoon size).
                 # Basically how many real vehicles are represented by one simulated vehicle (or platoon)
     tmax = t_max, # total simulation time in seconds
     print_mode = 1, # Will print if set to 1
